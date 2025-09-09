@@ -1,0 +1,174 @@
+{
+  "veg_pizzas": [
+    {
+      "name": "Margherita",
+      "desc": "Classic cheese & basil",
+      "price": "S: \u20b9140 | M: \u20b9260 | L: \u20b9430",
+      "img": "https://images.unsplash.com/photo-1548365328-8b7e3fd07d5a",
+      "bestseller": true
+    },
+    {
+      "name": "Cheese & Corn",
+      "desc": "Sweet corn with extra cheese",
+      "price": "S: \u20b9160 | M: \u20b9280 | L: \u20b9450",
+      "img": "https://images.unsplash.com/photo-1542831371-29b0f74f9713",
+      "bestseller": true
+    },
+    {
+      "name": "Paneer Tikka",
+      "desc": "Paneer tikka, onions & capsicum",
+      "price": "S: \u20b9180 | M: \u20b9310 | L: \u20b9490",
+      "img": "https://images.unsplash.com/photo-1541745537413-b804bfb5d6b3",
+      "bestseller": true
+    },
+    {
+      "name": "Veggie Delight",
+      "desc": "Onion, capsicum, tomato, olives",
+      "price": "S: \u20b9170 | M: \u20b9300 | L: \u20b9480",
+      "img": "https://images.unsplash.com/photo-1600628421055-4b9d99b6c6b0",
+      "bestseller": true
+    }
+  ],
+  "nonveg_pizzas": [
+    {
+      "name": "Chicken Tikka",
+      "desc": "Spicy chicken tikka & onions",
+      "price": "S: \u20b9200 | M: \u20b9340 | L: \u20b9520",
+      "img": "https://images.unsplash.com/photo-1542831371-29b0f74f9713",
+      "bestseller": true
+    },
+    {
+      "name": "BBQ Chicken",
+      "desc": "BBQ chicken, onion, capsicum",
+      "price": "S: \u20b9210 | M: \u20b9350 | L: \u20b9540",
+      "img": "https://images.unsplash.com/photo-1541745537413-b804bfb5d6b3"
+    }
+  ],
+  "chinese": [
+    {
+      "name": "Veg Manchurian (Gravy)",
+      "desc": "Tangy garlic sauce",
+      "price": "\u20b9220",
+      "img": "https://images.unsplash.com/photo-1604908554039-6e31b7a1a5d5"
+    },
+    {
+      "name": "Veg Hakka Noodles",
+      "desc": "Stir-fried noodles with veggies",
+      "price": "\u20b9200",
+      "img": "https://images.unsplash.com/photo-1604908180093-cfbe406c2c79"
+    },
+    {
+      "name": "Chilli Chicken (Dry)",
+      "desc": "Crispy chicken tossed in chilli sauce",
+      "price": "\u20b9280",
+      "img": "https://images.unsplash.com/photo-1617191518000-9e6f1a2a28c5",
+      "bestseller": true
+    }
+  ],
+  "pastas": [
+    {
+      "name": "White Sauce Pasta",
+      "desc": "Creamy alfredo style",
+      "price": "\u20b9240",
+      "img": "https://images.unsplash.com/photo-1523986371872-9d3ba2e2f642",
+      "bestseller": true
+    },
+    {
+      "name": "Red Sauce Pasta",
+      "desc": "Tangy tomato arrabbiata",
+      "price": "\u20b9230",
+      "img": "https://images.unsplash.com/photo-1521389508051-d7ffb5dc8bbf"
+    }
+  ],
+  "burgers": [
+    {
+      "name": "Veggie Burger",
+      "desc": "Crispy patty, lettuce & mayo",
+      "price": "\u20b9120",
+      "img": "https://images.unsplash.com/photo-1551782450-17144c3d49b4"
+    },
+    {
+      "name": "Chicken Burger",
+      "desc": "Juicy chicken fillet",
+      "price": "\u20b9150",
+      "img": "https://images.unsplash.com/photo-1550547660-d9450f859349"
+    }
+  ],
+  "sandwiches": [
+    {
+      "name": "Veg Grilled Sandwich",
+      "desc": "Cheese, onion & capsicum",
+      "price": "\u20b9110",
+      "img": "https://images.unsplash.com/photo-1541014741259-de529411b96a"
+    },
+    {
+      "name": "Paneer Tikka Sandwich",
+      "desc": "Stuffed with paneer tikka",
+      "price": "\u20b9140",
+      "img": "https://images.unsplash.com/photo-1552332386-f8dd00dc2f85"
+    }
+  ],
+  "wraps": [
+    {
+      "name": "Paneer Kathi Roll",
+      "desc": "Paneer tikka filling",
+      "price": "\u20b9150",
+      "img": "https://images.unsplash.com/photo-1562967916-eb82221dfb36"
+    },
+    {
+      "name": "Chicken Kathi Roll",
+      "desc": "Spicy chicken filling",
+      "price": "\u20b9170",
+      "img": "https://images.unsplash.com/photo-1617191518000-9e6f1a2a28c5"
+    }
+  ],
+  "sides": [
+    {
+      "name": "Garlic Bread",
+      "desc": "Buttery & herby",
+      "price": "\u20b9120",
+      "img": "https://images.unsplash.com/photo-1549931319-d38a8b08285a"
+    },
+    {
+      "name": "French Fries",
+      "desc": "Crispy & golden",
+      "price": "\u20b9100",
+      "img": "https://images.unsplash.com/photo-1550547660-d9450f859349"
+    }
+  ],
+  "desserts_beverages": [
+    {
+      "name": "Chocolate Brownie",
+      "desc": "Rich & fudgy",
+      "price": "\u20b9130",
+      "img": "https://images.unsplash.com/photo-1606313564200-e75d5e30476f"
+    },
+    {
+      "name": "Chocolate Shake",
+      "desc": "Thick & creamy",
+      "price": "\u20b9150",
+      "img": "https://images.unsplash.com/photo-1551024709-8f23befc6cf7",
+      "bestseller": true
+    },
+    {
+      "name": "Cold Coffee",
+      "desc": "Iced & refreshing",
+      "price": "\u20b9120",
+      "img": "https://images.unsplash.com/photo-1498804103079-a6351b050096"
+    }
+  ],
+  "specials": [
+    {
+      "name": "Pizza Mania Combos",
+      "desc": "Value combos with 2 mini pizzas + sides",
+      "price": "As per in-store menu",
+      "img": "https://images.unsplash.com/photo-1548365328-8b7e3fd07d5a"
+    },
+    {
+      "name": "BOGO Tue & Wed",
+      "desc": "Buy 1 Get 1 Free on Medium & Large Pizzas",
+      "price": "Tuesdays & Wednesdays only",
+      "img": "https://images.unsplash.com/photo-1601924582971-b0c5be31b623"
+    }
+  ]
+}

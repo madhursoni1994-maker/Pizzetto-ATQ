@@ -1,0 +1,8 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+body { @apply bg-dark text-white font-sans; }
+.card { @apply rounded-2xl bg-charcoal/60 border border-white/10 p-4 shadow-soft; }
+.tab { @apply px-4 py-2 rounded-full border border-white/10; }
+.tab-active { @apply bg-primary text-black border-primary; }
